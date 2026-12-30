@@ -611,3 +611,15 @@ footer a{ color: var(--muted); }
   .pub-thumb-link{ width: 100%; }
   .pub-thumb{ height: auto; max-height: 260px; }
 }
+
+
+/* ---------- full publications page: smaller figure beside each paper ---------- */
+.pubs-all .pub-thumb-link{ width: 200px; }
+.pubs-all .pub-thumb{ height: 130px; padding: 6px; }
+@media (max-width: 640px){
+  .pubs-all .pub-thumb-link{ width: 100%; }
+  .pubs-all .pub-thumb{ height: auto; max-height: 220px; }
+}
+
+/* long URLs/DOIs must wrap instead of widening the page on phones */
+.pub-title, .pub-authors, .pub-meta{ overflow-wrap: anywhere; }
