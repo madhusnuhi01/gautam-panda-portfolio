@@ -30,7 +30,7 @@ A static, single-repo portfolio site for Prof. Dr. Gautam Panda (Chief Scientist
 ## Updating content later
 
 - Edit the text directly inside `index.html` / `publications.html` — everything is plain, readable markup, no build tooling required.
-- Contact details, links (CDRI profile, Google Scholar, ORCID, lab site) and the stat numbers in the hero section are the easiest things to keep current — search for them near the top of `index.html`.
+- Contact details, links (CDRI profile, Google Scholar, ORCID, lab site) and the stat numbers in the hero section are the easiest things to keep current — search for them near the top of `index.html`
 - To add a new publication, copy an existing `<li class="pub">…</li>` block in `publications.html` under the correct `<div class="year-head">` (add a new year heading if needed).
 
 ## Notes on what was left out
